@@ -1,0 +1,2 @@
+# soc-detection-lab-wazuh
+
